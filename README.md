@@ -1,40 +1,43 @@
-<!-- Profile Header -->
-<h1 align="center">👋 Hey, I'm Arata</h1>
-<h3 align="center">💻 Full-Stack Developer | 🐧 Linux Enthusiast | 🛡️ Security Learner</h3>
-
----
-
-<!-- Gradient banner -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Frontend-HTML%20|%20CSS%20(Tailwind/Bootstrap)%20|%20JavaScript-blueviolet?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Backend-Node.js%20|%20Express.js-purple?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Database-MySQL-blue?style=for-the-badge">
-</p>
-
----
-
-### About Me  
-- 🔭 Working on **full-stack projects**  
-- 🌱 Learning **Express.js, Tailwind & React**  
-- 🛡️ Exploring **Cybersecurity & Shell scripting**  
-- 🐧 Daily driving **Fedora Linux**  
----
-
-### GitHub Stats  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Arata-12&show_icons=true&theme=radical" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arata-12&layout=compact&theme=radical" height="150"/>
-</p>
-
----
-
-### Connect with Me  
-<p align="center">
-  <a href="https://ma.linkedin.com/in/abdeslam-retmi-185b8024a"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"></a>
-  <a href="https://twitter.com"><img src="https://img.shields.io/badge/Twitter-skyblue?style=for-the-badge&logo=twitter"></a>
-  <a href="mailto:retmiabdeslam@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"></a>
-</p>
-
----
-
-⭐️ From [Arata-12](https://github.com/Arata-12)
+ # Abdeslam Retmi (Arata)
+                                                                                                                             
+    **Junior Full-Stack Developer** focused on building reliable web applications with Node.js, Express, and SQL — with a    
+    strong interest in Linux environments and application security.
+  
+    Based in Morocco · Open to Junior Full-Stack / Backend roles
+  
+    [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://ma.
+    linkedin.com/in/abdeslam-retmi-185b8024a)                                                                                
+    [![Email](https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white)](mailto:retmiabdeslam
+    @gmail.com)                                                                                                              
+                                                                                                                             
+    ---
+  
+    ### Featured Projects
+  
+    | Project | Description | Stack | Highlights |
+    | :--- | :--- | :--- | :--- |
+    | **[Online Exam Platform](https://github.com/Arata-12/online-exam-platform)** | Role-based web platform for teachers to 
+    create/manage timed exams and track student results. | Node.js, Express, MySQL, JWT, Vanilla JS | MVC backend,           
+    parameterized SQL queries, bcrypt auth, rate limiting, PR-based team workflow |
+    <!-- Upcoming projects:                                                                                                     
+    --> 
+  
+    ---
+  
+    ### Tech Stack
+  
+    | Area | Technologies |
+    | :--- | :--- |
+    | **Backend** | Node.js, Express.js, REST APIs, JWT Authentication |
+    | **Database** | MySQL (relational schema design, parameterized queries) |
+    | **Frontend** | JavaScript (ES6+), HTML5, CSS3,tailwind, Responsive Design |
+    | **Environment & Workflow** | Fedora Linux, Bash/Shell, Git & GitHub (branch/PR workflow) |
+  
+    ---
+  
+    ### Currently Focusing On
+  
+    - Transitioning full-stack builds to **TypeScript + React + PostgreSQL**
+    - Strengthening engineering discipline: **automated testing, Docker, and GitHub Actions CI/CD**
+    - Practicing **web application security** (OWASP Top 10, authorization & input validation)                               
+  
